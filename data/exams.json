@@ -1,0 +1,8 @@
+[
+  {
+    "id": "python-final",
+    "title": "Программирование на языке Python",
+    "description": "Итоговое тестирование по основам Python",
+    "file": "data/python-final.json"
+  }
+]

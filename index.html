@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тренажёр экзаменов</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 id="app-title">Подготовка к экзаменам</h1>
+      <button id="back-btn" class="btn-secondary hidden">← К выбору экзамена</button>
+    </header>
+
+    <!-- Экран 1: Выбор экзамена -->
+    <section id="screen-exams" class="grid"></section>
+
+    <!-- Экран 2: Выбор режима обучения -->
+    <section id="screen-modes" class="hidden">
+      <h2 id="selected-exam-title"></h2>
+      <p id="selected-exam-stats" class="muted"></p>
+
+      <div class="mode-cards">
+        <div class="card mode-card" id="btn-mode-all">
+          <h3>Весь экзамен целиком</h3>
+          <p>Все вопросы подряд (можно включить перемешивание)</p>
+          <label class="checkbox-label" onclick="event.stopPropagation()">
+            <input type="checkbox" id="shuffle-questions" checked />
+            Перемешать порядок вопросов
+          </label>
+          <button class="btn-primary">Начать полный тест</button>
+        </div>
+
+        <div class="card">
+          <h3>Обучение по группам</h3>
+          <p id="groups-description">Разбивка на удобные блоки для запоминания</p>
+          <div id="groups-list" class="groups-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Экран 3: Прохождение теста -->
+    <section id="screen-quiz" class="hidden">
+      <div class="quiz-header">
+        <span id="quiz-progress">Вопрос 1 из 25</span>
+        <span id="quiz-score">Верно: 0</span>
+      </div>
+      <div class="progress-bar"><div id="progress-fill"></div></div>
+
+      <div class="card question-card">
+        <pre id="question-text" class="question-text"></pre>
+        <div id="options-list" class="options-list"></div>
+      </div>
+
+      <div class="quiz-footer">
+        <button id="btn-quit-quiz" class="btn-secondary">Завершить досрочно</button>
+        <button id="btn-next" class="btn-primary hidden">Следующий вопрос →</button>
+      </div>
+    </section>
+
+    <!-- Экран 4: Результаты и работа над ошибками -->
+    <section id="screen-result" class="hidden">
+      <div class="card result-card">
+        <h2>Тест завершён!</h2>
+        <div id="result-percentage" class="big-score">85%</div>
+        <p id="result-summary"></p>
+        <div class="result-actions">
+          <button id="btn-retry-mistakes" class="btn-warning hidden">Повторить ошибки</button>
+          <button id="btn-retry-same" class="btn-primary">Пройти заново</button>
+          <button id="btn-back-modes" class="btn-secondary">К выбору режима</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
