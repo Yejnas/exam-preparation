@@ -4,5 +4,17 @@
     "title": "Программирование на языке Python",
     "description": "Итоговое тестирование по основам Python",
     "file": "data/python-final.json"
+  },
+  {
+    "id": "entrepreneurship-intro",
+    "title": "Введение в предпринимательство",
+    "description": "100 тестовых вопросов по основам предпринимательства",
+    "file": "data/entrepreneurship-intro.json"
+  },
+  {
+    "id": "java-basics",
+    "title": "Тест по Java",
+    "description": "50 тестовых вопросов по основам Java",
+    "file": "data/java-basics.json"
   }
 ]
