@@ -1,5 +1,11 @@
 [
   {
+    "id": "linux",
+    "title": "Тест по Linux",
+    "description": "80 тестовых вопросов по основам Linux",
+    "file": "data/linux.json"
+  },
+  {
     "id": "python-final",
     "title": "Программирование на языке Python",
     "description": "Итоговое тестирование по основам Python",
